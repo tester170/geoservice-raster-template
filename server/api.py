@@ -46,7 +46,7 @@ class Request(BaseModel):  # Тело запроса всех режимов.
 
 
 def asset_ok():
-    """Доступен ли сервису ассет обучающих точек из карточки (роль Earth Engine Resource Viewer)."""
+    """Доступен ли сервису ассет обучающих точек из карточки (роль Earth Engine Resource Admin)."""
     if not CARD.get("training_asset"):  # Ассет не указан.
         return None  # Точки хранятся в описании классификатора.
     try:
